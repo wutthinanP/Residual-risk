@@ -8,7 +8,7 @@
 
 ## 💼 Experience
 
-### Full-Stack Developer Intern — [404holding]
+### Full-Stack Developer Intern — [404 HOLDING CO., LTD]
 
 📅 [Internship Dates]
 
