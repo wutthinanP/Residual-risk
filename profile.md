@@ -1,6 +1,6 @@
 # Wutthinan Poompraman
 
-![Profile picture of wutthinan](https://github.com/wutthinanP.png)
+![Profile picture of Wutthinan](img/profilewutthinan.png)
 
 [GitHub profile: wutthinan](https://github.com/wutthinanP)
 
