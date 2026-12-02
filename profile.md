@@ -8,7 +8,7 @@
 
 ## 💼 Experience
 
-### Full-Stack Developer Intern — [Company Name]
+### Full-Stack Developer Intern — [404holding]
 
 📅 [Internship Dates]
 
